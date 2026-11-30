@@ -1,4 +1,6 @@
 # SMS Spam Detection using Machine Learning
+## 🚀 Live Demo
+[Click here to use the live web app!](https://sms-spam-detection-ml-9m9tv9orqjx54yk5zg8ez9.streamlit.app/)
 
 ## 📌 Project Overview
 This project is an end-to-end Machine Learning web application that classifies SMS messages as "Spam" or "Ham" (legitimate). The model uses Natural Language Processing (NLP) and is deployed using Streamlit for real-time predictions.
